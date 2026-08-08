@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="6cda2742-d69a-4bdf-a9dd-0ffe0311b54a" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/Python(corey).iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/01_main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/02_Strings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/03_int&amp;floats.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/04_List,Tuple&amp;Sets.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/05_Dict,KeyValPairs.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/06_Conditionals&amp;Booleans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/07_Loops&amp;Iterations.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/08_Functions.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/09_Modules&amp;STDLibrary.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/10_OSmodule.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/11_DateTime.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/12_FileObjects.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/13_RandomModule.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/14_parse_csv.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/15_ re_Module.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/16_Error&amp;ExpHandling.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/17_DuckTyping&amp;EAFP.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/18_F_strings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/19_Generators.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/20_Decorators.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/21_OOP-class&amp;Ins.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/22_OOP-classVar.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/23_OOP-class&amp;staticMethods.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/24_OOP-Inheritance.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/25_OOP-specialMethods.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/26_OOP-PropertyDecorator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/27_json_module.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/28_ContextManager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/29_str_repr.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/30_Sql_Litemodule.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/31_Logging.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/32_if__name__=='__main__'.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/33_Unittesting.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/company.db" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/employee.db" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flask_blog/02_Templates/static/main.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flask_blog/02_Templates/template/about.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flask_blog/02_Templates/template/home.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flask_blog/02_Templates/template/layout.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flask_blog/03_forms-validation/templates/about.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flask_blog/03_forms-validation/templates/home.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flask_blog/03_forms-validation/templates/layout.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flask_blog/03_forms-validation/templates/login.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flask_blog/03_forms-validation/templates/register.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flask_blog/flaskblog.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flask_blog/forms.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flask_blog/site.db" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flask_blog/static/main.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/names1.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/states.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/text1.txt" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/02_Strings.py" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="3AeNKRMyfNIoocYOf1wFd5d8Qiq" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python tests.Python tests in 33_Unittesting.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python.01_flaskblog.executor&quot;: &quot;Run&quot;,
+    &quot;Python.01_main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.02_Strings.executor&quot;: &quot;Run&quot;,
+    &quot;Python.03_int&amp;floats.executor&quot;: &quot;Run&quot;,
+    &quot;Python.04_List,Tuple&amp;Sets.executor&quot;: &quot;Run&quot;,
+    &quot;Python.06_Conditionals&amp;Booleans.executor&quot;: &quot;Run&quot;,
+    &quot;Python.07_Loops&amp;Iterations.executor&quot;: &quot;Run&quot;,
+    &quot;Python.08_Functions.executor&quot;: &quot;Run&quot;,
+    &quot;Python.09_Modules&amp;STDLibrary.executor&quot;: &quot;Run&quot;,
+    &quot;Python.10_OSmodule.executor&quot;: &quot;Run&quot;,
+    &quot;Python.11_DateTime.executor&quot;: &quot;Run&quot;,
+    &quot;Python.12_FileObjects.executor&quot;: &quot;Run&quot;,
+    &quot;Python.13_RandomModule.executor&quot;: &quot;Run&quot;,
+    &quot;Python.15_ re_Module.executor&quot;: &quot;Run&quot;,
+    &quot;Python.16_Error&amp;ExpHandling.executor&quot;: &quot;Run&quot;,
+    &quot;Python.17_DuckTyping&amp;EAFP.executor&quot;: &quot;Run&quot;,
+    &quot;Python.18_F_strings.executor&quot;: &quot;Run&quot;,
+    &quot;Python.19_Generators.executor&quot;: &quot;Run&quot;,
+    &quot;Python.20_Decorators.executor&quot;: &quot;Run&quot;,
+    &quot;Python.21_OOP-class&amp;Ins.executor&quot;: &quot;Run&quot;,
+    &quot;Python.22_OOP-classVar.executor&quot;: &quot;Run&quot;,
+    &quot;Python.23_OOP-class&amp;staticMethods.executor&quot;: &quot;Run&quot;,
+    &quot;Python.24_OOP-Inheritance.executor&quot;: &quot;Run&quot;,
+    &quot;Python.25_OOP-specialMethods.executor&quot;: &quot;Run&quot;,
+    &quot;Python.26_OOP-PropertyDecorator.executor&quot;: &quot;Run&quot;,
+    &quot;Python.27_json_module.executor&quot;: &quot;Run&quot;,
+    &quot;Python.28_ContextManager.executor&quot;: &quot;Run&quot;,
+    &quot;Python.29_str_repr.executor&quot;: &quot;Run&quot;,
+    &quot;Python.30_Sql_Litemodule.executor&quot;: &quot;Run&quot;,
+    &quot;Python.31_Logging.executor&quot;: &quot;Run&quot;,
+    &quot;Python.app.executor&quot;: &quot;Run&quot;,
+    &quot;Python.flaskblog.executor&quot;: &quot;Run&quot;,
+    &quot;Python.forms.executor&quot;: &quot;Run&quot;,
+    &quot;Python.if__name__=='__main__'.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Lenovo\PycharmProjects\Python(corey)\flask_blog" />
+      <recent name="C:\Users\Lenovo\PycharmProjects\Python(corey)\flask_blog\02_Templates\template" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="app" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Python(corey)" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/FirstFlaskProject" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/FirstFlaskProject/app.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.app" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-fb887030ada0-aa17d162503b-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-243.21565.199" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6cda2742-d69a-4bdf-a9dd-0ffe0311b54a" name="Changes" comment="" />
+      <created>1772949011718</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1772949011718</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
